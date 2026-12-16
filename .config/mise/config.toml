@@ -2,7 +2,7 @@
 [tools]
 "pipx:pynvim" = "latest"
 "github:alltuner/mise-completions-sync" = "latest"
-ansible-core = "latest"
+ansible-core = { version = "latest", uvx_args = "--python 3.14" }  # pyyaml has no 3.15 wheels yet
 aws-cli = "latest"
 bat = "latest"
 bun = "latest"
@@ -22,7 +22,8 @@ prek = "latest"
 process-compose = "latest"
 python = "latest"
 ripgrep = "latest"
-semgrep = "latest"
+ruff = "latest"
+semgrep = { version = "latest", uvx_args = "--python 3.14" }  # ruamel-yaml-clib has no 3.15 wheels yet
 skate = "latest"
 starship = "latest"
 terraform = "latest"
