@@ -1,0 +1,21 @@
+[settings.dotfiles]
+relative_symlinks = true
+
+[dotfiles]
+"~/.zshenv" = {}
+"~/.tmux.conf" = {}
+"~/.tmux-config" = {}
+"~/.config/bat" = {}
+"~/.config/lazygit" = {}
+"~/.config/mise" = {}
+"~/.config/starship.toml" = {}
+"~/.config/zsh" = {}
+"~/.local/share/bin" = {}
+
+[dotfiles.linux-library]
+source = "Library"
+variants = [{ os = "linux", target = "~/Library" }]
+
+[dotfiles.macos-ghostty]
+source = "Library/Application Support/com.mitchellh.ghostty/config"
+variants = [{ os = "macos", target = "~/Library/Application Support/com.mitchellh.ghostty/config" }]
